@@ -50,7 +50,25 @@
       content: "";
       z-index: 0;
     }
-    .hero-content { position: relative; z-index: 1; max-width: 700px; }
+    .hero-layout {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 250px;
+      align-items: center;
+      gap: 2rem;
+    }
+    .hero-content { max-width: 700px; }
+    .portrait {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      border: 5px solid white;
+      border-radius: 22px;
+      object-fit: cover;
+      object-position: 65% center;
+      box-shadow: 0 12px 35px rgb(23 33 58 / 14%);
+    }
     .eyebrow {
       display: inline-block;
       margin: 0 0 1rem;
@@ -98,6 +116,8 @@
     footer { padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: .9rem; }
     @media (max-width: 700px) {
       main { padding-top: 1.5rem; }
+      .hero-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+      .portrait { width: min(100%, 240px); }
       .cards { grid-template-columns: 1fr; }
       .contact { align-items: flex-start; flex-direction: column; }
       .hero::after { top: -160px; right: -180px; }
@@ -110,13 +130,16 @@
   </header>
   <main class="wrap" id="top">
     <section class="hero" aria-labelledby="page-title">
-      <div class="hero-content">
-        <p class="eyebrow">Learn by understanding and doing</p>
-        <h1 id="page-title">Make computing click.</h1>
-        <p class="intro">Computing lessons for young learners and students studying for school and pre-university programmes. Build confidence, strengthen fundamentals, and explore how technology works.</p>
-        <a class="button" href="https://wa.me/6598344008" target="_blank" rel="noopener noreferrer" aria-label="Contact me on WhatsApp at +65 9834 4008">
-          Contact me on WhatsApp <span aria-hidden="true">&#8599;</span>
-        </a>
+      <div class="hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">Learn by understanding and doing</p>
+          <h1 id="page-title">Make computing click.</h1>
+          <p class="intro">Computing lessons for young learners and students studying for school and pre-university programmes. Build confidence, strengthen fundamentals, and explore how technology works.</p>
+          <a class="button" href="https://wa.me/6598344008" target="_blank" rel="noopener noreferrer" aria-label="Contact me on WhatsApp at +65 9834 4008">
+            Contact me on WhatsApp <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+        <img class="portrait" src="assets/timo_pic.jpeg" alt="Computing tutor helping a student">
       </div>
     </section>
 
