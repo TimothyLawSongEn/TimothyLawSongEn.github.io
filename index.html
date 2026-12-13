@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Computing tutoring in Scratch, Python, O-Level Computing, H2 Computing, and International Baccalaureate Computing.">
+  <title>Computing Tutor | Scratch, Python &amp; Computer Science</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17213a;
+      --muted: #596780;
+      --paper: #f7f8fc;
+      --card: #fff;
+      --accent: #5546d7;
+      --accent-dark: #4033b5;
+      --line: #e3e7f0;
+      --mint: #e2f6ef;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(100% - 2rem, 1020px); margin-inline: auto; }
+    header { padding: 1.25rem 0; }
+    .brand { color: var(--ink); font-weight: 750; text-decoration: none; letter-spacing: -.02em; }
+    main { padding: 3.5rem 0 5rem; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(2rem, 7vw, 5rem);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--card);
+      box-shadow: 0 18px 55px rgb(23 33 58 / 6%);
+    }
+    .hero::after {
+      position: absolute;
+      top: -90px;
+      right: -80px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: var(--mint);
+      content: "";
+      z-index: 0;
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 700px; }
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 1rem;
+      padding: .35rem .75rem;
+      border-radius: 99px;
+      background: var(--mint);
+      color: #15583f;
+      font-size: .85rem;
+      font-weight: 700;
+      letter-spacing: .03em;
+    }
+    h1 { max-width: 650px; margin: 0; font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.06; letter-spacing: -.055em; }
+    .intro { max-width: 590px; margin: 1.25rem 0 1.75rem; color: var(--muted); font-size: clamp(1.05rem, 2.5vw, 1.2rem); }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      padding: .8rem 1.15rem;
+      border-radius: 10px;
+      background: var(--accent);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .15s ease, transform .15s ease;
+    }
+    .button:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .button:focus-visible, a:focus-visible { outline: 3px solid #f3a712; outline-offset: 3px; }
+    .section-heading { margin: 3rem 0 1rem; font-size: 1.65rem; letter-spacing: -.035em; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .card { padding: 1.4rem; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+    .card h3 { margin: 0 0 .45rem; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .contact {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-top: 2rem;
+      padding: 1.5rem;
+      border-radius: 16px;
+      background: #eeedff;
+    }
+    .contact h2 { margin: 0 0 .2rem; font-size: 1.3rem; }
+    .contact p { margin: 0; color: var(--muted); }
+    footer { padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 700px) {
+      main { padding-top: 1.5rem; }
+      .cards { grid-template-columns: 1fr; }
+      .contact { align-items: flex-start; flex-direction: column; }
+      .hero::after { top: -160px; right: -180px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#top">Computing Tutor</a>
+  </header>
+  <main class="wrap" id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <p class="eyebrow">Learn by understanding and doing</p>
+        <h1 id="page-title">Make computing click.</h1>
+        <p class="intro">Computing lessons for young learners and students studying for school and pre-university programmes. Build confidence, strengthen fundamentals, and explore how technology works.</p>
+        <a class="button" href="https://wa.me/6598344008" target="_blank" rel="noopener noreferrer" aria-label="Contact me on WhatsApp at +65 9834 4008">
+          Contact me on WhatsApp <span aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="subjects-title">
+      <h2 class="section-heading" id="subjects-title">What I teach</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Scratch &amp; Python</h3>
+          <p>Programming foundations for children aged 5–12, using creative projects to practise computational thinking.</p>
+        </article>
+        <article class="card">
+          <h3>O-Level Computing</h3>
+          <p>Support with core computing concepts and learning the subject with confidence.</p>
+        </article>
+        <article class="card">
+          <h3>H2 &amp; IB Computing</h3>
+          <p>Computing support for H2 Computing and International Baccalaureate Computing students.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Interested in lessons?</h2>
+        <p>Message me on WhatsApp to ask about tutoring.</p>
+      </div>
+      <a class="button" href="https://wa.me/6598344008" target="_blank" rel="noopener noreferrer">WhatsApp: +65 9834 4008</a>
+    </section>
+  </main>
+  <footer class="wrap">Computing tutoring · Scratch · Python · O-Level · H2 · IB</footer>
+</body>
+</html>
